@@ -1,0 +1,100 @@
+{
+  "premium-office-fit-out-lahore": {
+    "title": "Premium Office Fit-Out — Lahore",
+    "cat": "Corporate Office Fit-Outs",
+    "loc": "Lahore",
+    "role": "Completed as Project Manager — Lahore",
+    "img": "assets/img/original/lahore-lounge-area.jpg",
+    "desc": [
+      "A premium corporate office fit-out in Lahore, completed by our Founder & CEO Faisal Khan in his role as Project Manager. The finished space combines a marble-floored reception and corridors, glass cabins, wooden slat partitions and a refined lounge area — with concealed lighting and cassette air-conditioning throughout.",
+      "The photos on this page are from the actual completed project, showing the reception, corridors, lounge, meeting room and washrooms as handed over. This project reflects the planning, supervision and finishing standards Faisal Khan now brings to INTEGRA AEC CONTRACTING projects."
+    ],
+    "scope": ["Reception & marble flooring", "Glass cabins & corridors", "False ceilings with cassette AC", "Wooden slat partitions & wall panelling", "Lounge & meeting rooms", "Washrooms & complete lighting"],
+    "gallery": ["assets/img/original/lahore-corridor.jpg", "assets/img/original/lahore-lounge.jpg", "assets/img/original/lahore-slat-partition.jpg", "assets/img/original/lahore-meeting-room.jpg", "assets/img/original/lahore-washroom.jpg", "assets/img/original/lahore-reception.jpg"],
+    "note": "Photos from the actual completed project."
+  },
+  "abl-dha-broadway-exclusive-branch-lahore": {
+    "title": "ABL DHA Broadway Exclusive Branch — Lahore",
+    "cat": "Banking Sector Fit-Outs",
+    "loc": "Lahore",
+    "role": "Banking Sector Fit-Out — Lahore",
+    "img": "assets/img/original/abl-exterior.jpg",
+    "desc": [
+      "The Allied Bank DHA Broadway Exclusive Branch at Babar Block, Lahore — a complete banking environment with a glass-fronted building exterior and illuminated branch signage, a tiered auditorium and training hall, open workstation floors and glass cabins, plus reception, corridors and a lift lobby finished in polished stone flooring.",
+      "The photos on this page are from the actual branch, showing the auditorium, training hall, open office floor, reception, lift lobby, black marble staircase and calligraphy wall as completed. This project forms part of the banking-sector fit-out experience in Lahore that our Founder & CEO Faisal Khan brings to INTEGRA AEC CONTRACTING."
+    ],
+    "scope": ["Branch exterior & signage frontage", "Tiered auditorium & training hall", "Open workstations & glass cabins", "Reception & polished stone flooring", "Lift lobby & black marble staircase", "Ceilings, lighting & cassette AC"],
+    "gallery": ["assets/img/original/abl-auditorium.jpg", "assets/img/original/abl-open-office.jpg", "assets/img/original/abl-training-hall.jpg", "assets/img/original/abl-reception.jpg", "assets/img/original/abl-lobby.jpg", "assets/img/original/abl-staircase.jpg", "assets/img/original/abl-calligraphy.jpg"],
+    "note": "Photos from the actual completed project."
+  },
+  "abl-mehmood-ali-qasuri-road-gulberg-lahore": {
+    "title": "ABL Mehmood Ali Qasuri Road — Gulberg, Lahore",
+    "cat": "Banking Sector Fit-Outs",
+    "loc": "Lahore",
+    "role": "Banking Sector Fit-Out — Gulberg, Lahore",
+    "img": "assets/img/original/abl-gulberg-circular-lounge.jpg",
+    "desc": [
+      "The Allied Bank premises on Mehmood Ali Qasuri Road, Gulberg, Lahore — a premium banking office fit-out combining a boardroom with integrated AV and video-conferencing, executive offices and glass cabins, a tiered auditorium, open workstation areas and a circular lounge with curved seating, all finished with polished marble flooring, feature ceilings and cassette air-conditioning.",
+      "The photos on this page are from the actual completed premises, showing the circular lounge, boardroom, executive office, auditorium, glass cabins, pantry and washrooms as handed over. This project forms part of the banking-sector fit-out experience in Lahore that our Founder & CEO Faisal Khan brings to INTEGRA AEC CONTRACTING."
+    ],
+    "scope": ["Boardroom with AV & video-conferencing", "Executive offices & glass cabins", "Tiered auditorium seating", "Open workstations & lounge areas", "Pantry, breakout counter & washrooms", "Marble flooring, ceilings & cassette AC"],
+    "gallery": ["assets/img/original/abl-gulberg-boardroom.jpg", "assets/img/original/abl-gulberg-executive-office.jpg", "assets/img/original/abl-gulberg-auditorium.jpg", "assets/img/original/abl-gulberg-glass-cabin.jpg", "assets/img/original/abl-gulberg-lounge-floor.jpg", "assets/img/original/abl-gulberg-pantry.jpg", "assets/img/original/abl-gulberg-washroom.jpg"],
+    "note": "Photos from the actual completed project."
+  },
+  "corporate-office-fit-out": {
+    "title": "Corporate Office Fit-Out",
+    "cat": "Corporate Office Fit-Outs",
+    "loc": "Karachi",
+    "role": "Workplace interiors — Karachi",
+    "img": "assets/img/original/project-1.jpg",
+    "desc": [
+      "Complete workplace interiors for corporate offices — from space planning and partitioning to ceilings, flooring, joinery and final handover. We coordinate civil, MEP and interior scope under one roof so your office opens on schedule, finished to a standard your team and clients notice.",
+      "Every fit-out starts with a site survey and a clear, itemised quotation, then proceeds in supervised stages with quality checks before handover."
+    ],
+    "scope": ["Space planning & layout coordination", "Glass and gypsum partitioning", "False ceilings, flooring & wall finishes", "Workstations, cabins & meeting rooms", "Electrical, lighting & HVAC coordination"],
+    "gallery": [],
+    "note": "Photo is illustrative of this service area. Our detailed project portfolio is shared with prospective clients during consultation."
+  },
+  "commercial-construction": {
+    "title": "Commercial Construction",
+    "cat": "Commercial Buildings",
+    "loc": "Karachi",
+    "role": "Civil works — Karachi",
+    "img": "assets/img/original/project-2.jpg",
+    "desc": [
+      "Commercial construction and civil works delivered with proper planning, supervised labour and staged quality checks. From structural works to renovation and retrofitting, we keep your project moving and your investment protected.",
+      "One accountable team manages the complete scope — civil, MEP and finishes — with progress reporting throughout execution."
+    ],
+    "scope": ["Structural civil works", "Commercial plazas & office buildings", "Renovation & retrofitting", "Waterproofing & finishing works", "Site supervision & progress reporting"],
+    "gallery": [],
+    "note": "Photo is illustrative of this service area. Our detailed project portfolio is shared with prospective clients during consultation."
+  },
+  "design-and-planning": {
+    "title": "Design & Planning",
+    "cat": "Design & Planning",
+    "loc": "Karachi, Lahore & Islamabad",
+    "role": "AEC coordination",
+    "img": "assets/img/original/project-3.jpg",
+    "desc": [
+      "Good projects are won on paper before they are built on site. Our design and planning coordination brings architecture, engineering and construction (AEC) scope together — layouts, services coordination and execution planning — so site work starts with clear drawings and no surprises.",
+      "We align civil, MEP and interior requirements from day one, reducing rework, delays and cost overruns."
+    ],
+    "scope": ["Layout & space planning coordination", "Civil and MEP services coordination", "Execution planning & sequencing", "Material & finishing selection support", "Site survey & feasibility input"],
+    "gallery": [],
+    "note": "Photo is illustrative of this service area. Our detailed project portfolio is shared with prospective clients during consultation."
+  },
+  "turnkey-civil-and-mep": {
+    "title": "Turnkey Civil & MEP",
+    "cat": "Turnkey Civil & MEP",
+    "loc": "Karachi, Lahore & Islamabad",
+    "role": "Site execution",
+    "img": "assets/img/original/project-4.jpg",
+    "desc": [
+      "Complete turnkey packages where civil works and MEP systems are delivered seamlessly by one partner — one point of responsibility from site execution to testing, commissioning and handover.",
+      "Electrical, plumbing, HVAC and fire-safety coordination are planned together with the civil scope, so systems work as one and your space is handed over ready to use."
+    ],
+    "scope": ["Electrical distribution & lighting", "Plumbing & drainage systems", "HVAC installation coordination", "Fire-fighting & safety systems coordination", "Testing, commissioning & handover"],
+    "gallery": [],
+    "note": "Photo is illustrative of this service area. Our detailed project portfolio is shared with prospective clients during consultation."
+  }
+}

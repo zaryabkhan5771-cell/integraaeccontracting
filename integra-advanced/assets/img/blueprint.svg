@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0a0b0f"/>
+      <stop offset="0.55" stop-color="#101218"/>
+      <stop offset="1" stop-color="#070809"/>
+    </linearGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#c9a24b" stroke-opacity="0.10" stroke-width="1"/>
+    </pattern>
+    <pattern id="gridLg" width="200" height="200" patternUnits="userSpaceOnUse">
+      <path d="M200 0H0V200" fill="none" stroke="#c9a24b" stroke-opacity="0.18" stroke-width="1.4"/>
+    </pattern>
+    <radialGradient id="glow" cx="0.5" cy="0.42" r="0.6">
+      <stop offset="0" stop-color="#c9a24b" stop-opacity="0.18"/>
+      <stop offset="1" stop-color="#c9a24b" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <rect width="1200" height="800" fill="url(#bg)"/>
+  <rect width="1200" height="800" fill="url(#grid)"/>
+  <rect width="1200" height="800" fill="url(#gridLg)"/>
+  <rect width="1200" height="800" fill="url(#glow)"/>
+
+  <!-- Floor plan motif -->
+  <g stroke="#c9a24b" fill="none" stroke-opacity="0.55" stroke-width="2">
+    <rect x="360" y="210" width="480" height="360" rx="4"/>
+    <line x1="600" y1="210" x2="600" y2="570"/>
+    <line x1="360" y1="360" x2="840" y2="360"/>
+    <rect x="410" y="260" width="150" height="80" rx="3" stroke-opacity="0.35"/>
+    <rect x="640" y="260" width="160" height="80" rx="3" stroke-opacity="0.35"/>
+    <rect x="410" y="410" width="160" height="100" rx="3" stroke-opacity="0.35"/>
+    <rect x="630" y="410" width="170" height="100" rx="3" stroke-opacity="0.35"/>
+    <circle cx="600" cy="390" r="6" fill="#c9a24b" stroke="none"/>
+  </g>
+
+  <!-- Dimension lines -->
+  <g stroke="#c9a24b" stroke-opacity="0.4" stroke-width="1.4">
+    <line x1="360" y1="180" x2="840" y2="180"/>
+    <line x1="360" y1="172" x2="360" y2="188"/>
+    <line x1="840" y1="172" x2="840" y2="188"/>
+    <line x1="300" y1="210" x2="300" y2="570"/>
+    <line x1="292" y1="210" x2="308" y2="210"/>
+    <line x1="292" y1="570" x2="308" y2="570"/>
+  </g>
+
+  <text x="600" y="640" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="46" letter-spacing="6" fill="#e8c87a">DESIGN &amp; PLANNING</text>
+  <text x="600" y="678" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="17" letter-spacing="4" fill="#8a8a92">CONCEPT · LAYOUT · COORDINATION</text>
+</svg>
